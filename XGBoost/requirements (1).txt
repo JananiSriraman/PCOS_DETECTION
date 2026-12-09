@@ -1,0 +1,7 @@
+pandas
+numpy<2.0
+scikit-learn
+xgboost
+joblib
+gradio
+

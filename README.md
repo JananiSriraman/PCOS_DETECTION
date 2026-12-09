@@ -1,2 +1,12 @@
-# PCOS_DETECTION
-An ML-based PCOS/PCOD screening solution using DenseNet-121 for ultrasound image classification and XGBoost for questionnaire-based risk prediction. Integrates Grad-CAM for model explainability, leveraging Python and deep learning techniques to support early detection.
+---
+title: Pcos Gradcam Densenet
+emoji: 🏆
+colorFrom: indigo
+colorTo: red
+sdk: gradio
+sdk_version: 6.3.0
+app_file: app.py
+pinned: false
+---
+
+Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference

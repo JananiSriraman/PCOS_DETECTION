@@ -42,11 +42,7 @@ try:
     feature_order = joblib.load(feature_path)
 
     print("Model and preprocessing files loaded successfully.")
-@spaces.GPU
-def gpu_warmup():
-    return None
 
-gpu_warmup()
 
 except Exception as e:
     print("MODEL LOADING ERROR:", repr(e))
@@ -55,7 +51,7 @@ except Exception as e:
 # ==========================================
 # PREDICTION FUNCTION
 # ==========================================
-
+@spaces.GPU
 def predict_pcod(
     age, weight, height, cycle_length,
     irregular_periods, facial_hair, acne, hair_loss,

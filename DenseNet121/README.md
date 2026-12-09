@@ -1,6 +1,6 @@
-[README.md](https://github.com/user-attachments/files/36076613/README.md)
 ---
 title: Pcos Gradcam Densenet
+emoji: 🏆
 colorFrom: indigo
 colorTo: red
 sdk: gradio
